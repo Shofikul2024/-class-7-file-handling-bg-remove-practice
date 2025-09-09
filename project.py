@@ -2,6 +2,20 @@
 
 
 '''
+ai 3 ta pypi  packasge  manager  theke   pc te jekhane project korbo
+oikhane terminal a install korte hobe
+
+pip install pillow
+pip install rembg
+pip install onnxruntime
+
+
+
+'''
+
+
+
+'''
 1. import korte hobe from PIL import image
 2. import korte hobe from rembg import image
 3.image ti ke input nite hobe
